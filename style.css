@@ -1,0 +1,123 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    height: 1100px;
+    background-color: rgb(233, 190, 149);
+}
+h1{
+    font-size: xx-large;
+    font-weight: bolder;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+.shoes1{
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    grid-template-rows: 100px;
+    margin: 20px 20px;
+    column-gap: 50px;
+}
+#shoes1{
+    width: 100%;
+    border: 5px solid white;
+    border-radius: 10px;
+}
+.nike1{
+    margin-top: 130px;
+    color: rgb(77, 73, 73);
+}
+
+.all{
+    display: grid;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows: 100px;
+    margin-top: 360px;
+    column-gap: 10px;
+    margin-left: 15px;  
+}
+.shoes2{
+    height: 100px;
+}
+#shoes2{
+     width: 95%;
+    border: 5px solid white;
+    border-radius: 10px;
+    height: 300px;
+}
+
+#shoes3{
+     width: 95%;
+    border: 5px solid white;
+    border-radius: 10px;
+    height: 300px;
+}
+
+#shoes4{
+     width: 95%;
+    border: 5px solid white;
+    border-radius: 10px;
+    height: 300px;
+}
+.nike3{
+    margin-top: 20px;
+    color: rgb(77, 73, 73);
+}
+.nike2{
+    margin-top: 20px;
+    color: rgb(77, 73, 73);
+}
+.nike4{
+    margin-top: 20px;
+    color: rgb(77, 73, 73);
+}
+@media(max-width:950px){
+.shoes1{
+    display: grid;
+    grid-template-columns:repeat(2,1fr); 
+    }
+.nike1{
+     margin-top: 50px;
+}
+.all{
+    display: flex;
+    flex-direction: column;
+    margin-top: 200px;
+}
+.shoes2{
+    display: grid;
+     grid-template-columns:repeat(2,1fr);
+     column-gap: 20px;
+}
+.nike2{
+     margin-top: 80px;
+}
+.shoes3{
+    display: grid;
+    grid-template-columns:repeat(2,1fr); 
+    margin-top: 230px;
+    column-gap: 20px;
+    }
+.nike3{
+     margin-top: 80px;
+} 
+.shoes4{
+    display: grid;
+    grid-template-columns:repeat(2,1fr); 
+    margin-top: 20px;
+    column-gap: 20px;
+    margin-bottom: 30px;
+    }
+.nike4{
+     margin-top: 80px;
+}
+}
+
+
+
+
+
+
+
+
